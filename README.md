@@ -12,13 +12,15 @@
 ---
 
 ## 📌 About This Repository
-This repository documents my rigorous preparation and ongoing journey through the **Alangh Cyber Foundations™ Live Cohort**. Rather than just listing answers, this repo focuses on **methodology, threat modeling, and enterprise mitigation strategies**. 
+
+This repository documents my rigorous preparation and ongoing journey through the **Alangh Cyber Foundations™ Live Cohort**. Rather than just listing answers, this repo focuses on **methodology, threat modeling, and enterprise mitigation strategies**.
 
 > *"Security is my foundation. Resilience is my benchmark."*
 
 ---
 
 ## 🗺️ Navigation & Chapter Progress
+
 *Click on a chapter below to view the write-ups, lab exercises, and threat analyses.*
 
 | Chapter | Topic | Status | Write-up Link |
@@ -49,13 +51,18 @@ This repository documents my rigorous preparation and ongoing journey through th
 ---
 
 ## 🚀 The "Senior Edge"
-In every write-up, I include an **Enterprise Impact** section, analyzing how these foundational concepts scale in government, renewable energy, and NGO infrastructure. 
+
+In every write-up, I include an **Enterprise Impact** section, analyzing how these foundational concepts scale in government, renewable energy, and NGO infrastructure.
 
 ### 📂 Repository Structure
-- **`/chapters`**: Detailed markdown write-ups for each module.
-- **`/scripts`**: Custom Python/Bash automation tools developed during the course.
-- **`/assets`**: Network diagrams, threat models, and architecture maps.
-- **`/resources`**: Quick-reference cheatsheets and command guides.
+
+| Folder | Purpose |
+| :--- | :--- |
+| **`/chapters`** | Detailed markdown write-ups for each module. |
+| **`/scripts`** | Custom Python/Bash automation tools *(coming soon)*. |
+| **`/assets`** | Network diagrams, threat models, and architecture maps *(coming soon)*. |
+| **`/resources`** | Quick-reference cheatsheets and command guides *(coming soon)*. |
 
 ---
-*Note: Actual cohort test answers are kept private to maintain academic integrity. These write-ups focus on concepts, local lab experiments, and extended research.*
+
+> ⚠️ **Academic Integrity Notice:** Actual cohort test answers are kept private to maintain academic integrity. These write-ups focus on concepts, local lab experiments, and extended research.
