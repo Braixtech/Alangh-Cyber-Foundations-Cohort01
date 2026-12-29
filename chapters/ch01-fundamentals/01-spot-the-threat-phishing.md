@@ -1,10 +1,7 @@
 # 🕵️‍♂️ Scenario Analysis: The Parcel Text Message
 ![Chapter](https://img.shields.io/badge/Chapter-01-blue) ![Topic](https://img.shields.io/badge/Topic-Phishing-red) ![Tools](https://img.shields.io/badge/Tools-Whois,_URL_Analysis-green)
-![Chapter](https://img.shields.io/badge/Chapter-01-blue) 
-![Topic](https://img.shields.io/badge/Topic-Phishing-red) 
-![Tools](https://img.shields.io/badge/Tools-Whois,URL_Analysis-green)
 
-**Date:** December 29, 2026  
+**Date:** December 29, 2026
 **Concepts Covered:** Social Engineering, Smishing, URL Analysis, Typosquatting.
 
 ---
